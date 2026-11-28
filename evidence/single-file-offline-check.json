@@ -1,0 +1,280 @@
+{
+  "generatedAt": "2026-11-28T06:52:14.642Z",
+  "fileUrl": "file:///.../index.html",
+  "browser": "158.0.4370.33",
+  "viewports": [
+    {
+      "width": 320,
+      "h1Count": 1,
+      "h2Count": 4,
+      "images": [
+        {
+          "srcPrefix": "data:image/svg+xml;base64,PHN2",
+          "loaded": true
+        },
+        {
+          "srcPrefix": "data:image/webp;base64,UklGRth",
+          "loaded": true
+        },
+        {
+          "srcPrefix": "data:image/svg+xml;base64,PHN2",
+          "loaded": true
+        },
+        {
+          "srcPrefix": "data:image/svg+xml;base64,PHN2",
+          "loaded": true
+        },
+        {
+          "srcPrefix": "data:image/svg+xml;base64,PHN2",
+          "loaded": true
+        }
+      ],
+      "bodyBackground": "rgb(247, 250, 249)",
+      "heroHeadingFontSize": "34px",
+      "scrollWidth": 320,
+      "innerWidth": 320,
+      "externalLinks": [],
+      "inlineStyleAttributes": 0,
+      "overflow": false,
+      "requests": [],
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "width": 375,
+      "h1Count": 1,
+      "h2Count": 4,
+      "images": [
+        {
+          "srcPrefix": "data:image/svg+xml;base64,PHN2",
+          "loaded": true
+        },
+        {
+          "srcPrefix": "data:image/webp;base64,UklGRth",
+          "loaded": true
+        },
+        {
+          "srcPrefix": "data:image/svg+xml;base64,PHN2",
+          "loaded": true
+        },
+        {
+          "srcPrefix": "data:image/svg+xml;base64,PHN2",
+          "loaded": true
+        },
+        {
+          "srcPrefix": "data:image/svg+xml;base64,PHN2",
+          "loaded": true
+        }
+      ],
+      "bodyBackground": "rgb(247, 250, 249)",
+      "heroHeadingFontSize": "34px",
+      "scrollWidth": 375,
+      "innerWidth": 375,
+      "externalLinks": [],
+      "inlineStyleAttributes": 0,
+      "overflow": false,
+      "requests": [],
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "width": 390,
+      "h1Count": 1,
+      "h2Count": 4,
+      "images": [
+        {
+          "srcPrefix": "data:image/svg+xml;base64,PHN2",
+          "loaded": true
+        },
+        {
+          "srcPrefix": "data:image/webp;base64,UklGRth",
+          "loaded": true
+        },
+        {
+          "srcPrefix": "data:image/svg+xml;base64,PHN2",
+          "loaded": true
+        },
+        {
+          "srcPrefix": "data:image/svg+xml;base64,PHN2",
+          "loaded": true
+        },
+        {
+          "srcPrefix": "data:image/svg+xml;base64,PHN2",
+          "loaded": true
+        }
+      ],
+      "bodyBackground": "rgb(247, 250, 249)",
+      "heroHeadingFontSize": "34px",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "externalLinks": [],
+      "inlineStyleAttributes": 0,
+      "overflow": false,
+      "requests": [],
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "width": 768,
+      "h1Count": 1,
+      "h2Count": 4,
+      "images": [
+        {
+          "srcPrefix": "data:image/svg+xml;base64,PHN2",
+          "loaded": true
+        },
+        {
+          "srcPrefix": "data:image/webp;base64,UklGRth",
+          "loaded": true
+        },
+        {
+          "srcPrefix": "data:image/svg+xml;base64,PHN2",
+          "loaded": true
+        },
+        {
+          "srcPrefix": "data:image/svg+xml;base64,PHN2",
+          "loaded": true
+        },
+        {
+          "srcPrefix": "data:image/svg+xml;base64,PHN2",
+          "loaded": true
+        }
+      ],
+      "bodyBackground": "rgb(247, 250, 249)",
+      "heroHeadingFontSize": "38px",
+      "scrollWidth": 768,
+      "innerWidth": 768,
+      "externalLinks": [],
+      "inlineStyleAttributes": 0,
+      "overflow": false,
+      "requests": [],
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "width": 1024,
+      "h1Count": 1,
+      "h2Count": 4,
+      "images": [
+        {
+          "srcPrefix": "data:image/svg+xml;base64,PHN2",
+          "loaded": true
+        },
+        {
+          "srcPrefix": "data:image/webp;base64,UklGRth",
+          "loaded": true
+        },
+        {
+          "srcPrefix": "data:image/svg+xml;base64,PHN2",
+          "loaded": true
+        },
+        {
+          "srcPrefix": "data:image/svg+xml;base64,PHN2",
+          "loaded": true
+        },
+        {
+          "srcPrefix": "data:image/svg+xml;base64,PHN2",
+          "loaded": true
+        }
+      ],
+      "bodyBackground": "rgb(247, 250, 249)",
+      "heroHeadingFontSize": "43.008px",
+      "scrollWidth": 1024,
+      "innerWidth": 1024,
+      "externalLinks": [],
+      "inlineStyleAttributes": 0,
+      "overflow": false,
+      "requests": [],
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "width": 1200,
+      "h1Count": 1,
+      "h2Count": 4,
+      "images": [
+        {
+          "srcPrefix": "data:image/svg+xml;base64,PHN2",
+          "loaded": true
+        },
+        {
+          "srcPrefix": "data:image/webp;base64,UklGRth",
+          "loaded": true
+        },
+        {
+          "srcPrefix": "data:image/svg+xml;base64,PHN2",
+          "loaded": true
+        },
+        {
+          "srcPrefix": "data:image/svg+xml;base64,PHN2",
+          "loaded": true
+        },
+        {
+          "srcPrefix": "data:image/svg+xml;base64,PHN2",
+          "loaded": true
+        }
+      ],
+      "bodyBackground": "rgb(247, 250, 249)",
+      "heroHeadingFontSize": "50.4px",
+      "scrollWidth": 1200,
+      "innerWidth": 1200,
+      "externalLinks": [],
+      "inlineStyleAttributes": 0,
+      "overflow": false,
+      "requests": [],
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "width": 1440,
+      "h1Count": 1,
+      "h2Count": 4,
+      "images": [
+        {
+          "srcPrefix": "data:image/svg+xml;base64,PHN2",
+          "loaded": true
+        },
+        {
+          "srcPrefix": "data:image/webp;base64,UklGRth",
+          "loaded": true
+        },
+        {
+          "srcPrefix": "data:image/svg+xml;base64,PHN2",
+          "loaded": true
+        },
+        {
+          "srcPrefix": "data:image/svg+xml;base64,PHN2",
+          "loaded": true
+        },
+        {
+          "srcPrefix": "data:image/svg+xml;base64,PHN2",
+          "loaded": true
+        }
+      ],
+      "bodyBackground": "rgb(247, 250, 249)",
+      "heroHeadingFontSize": "54px",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "externalLinks": [],
+      "inlineStyleAttributes": 0,
+      "overflow": false,
+      "requests": [],
+      "consoleErrors": [],
+      "failedRequests": []
+    }
+  ],
+  "tests": {
+    "menuAndForm": {
+      "opened": "true",
+      "closed": "false",
+      "blankErrors": 4,
+      "success": {
+        "visible": true,
+        "message": "Thanks — your request has been recorded on this device.",
+        "cleared": true
+      },
+      "consoleErrors": []
+    }
+  },
+  "allPassed": true
+}

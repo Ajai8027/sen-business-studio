@@ -1,9 +1,22 @@
 OPEN THE FINISHED WEBSITE HERE
 
+Live website (works on desktop and mobile):
 https://sen-business-studio.vercel.app
 
-Open this link on desktop or mobile to see the rendered website.
+OFFLINE SINGLE-FILE OPTION
 
-Do not open index.html from the Google Drive preview. Google Drive shows the source code, not the finished page. It also cannot load the linked CSS, JavaScript and image files.
+The project's index.html is self-contained. All CSS, JavaScript and images are embedded in that one file, so it renders the full site offline when opened in a browser. No other project files are needed.
 
-The Google Drive folder is the deliverables bundle. The live website is hosted on Vercel and is the correct output view on every device.
+Do not use Google Drive preview. Drive shows the source code instead of the rendered page.
+
+Android:
+1. Download index.html from Drive.
+2. Open it from Files/Downloads.
+3. If Drive shows code, use Open with > Chrome or Edge.
+
+iPhone:
+1. Save index.html to Files.
+2. Open it with a browser that supports local HTML, such as Chrome or a file-manager browser like Documents by Readdle.
+3. Safari/Files Quick Look may show source rather than rendering the page.
+
+If in doubt, open the live Vercel URL above. It gives the same output view on every device.

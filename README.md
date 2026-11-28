@@ -19,7 +19,7 @@ Then visit `http://localhost:4174/index.html`.
 
 ```text
 .
-├── index.html                  the only HTML entry point; semantic page markup
+├── index.html                  self-contained offline build; CSS, JS and images embedded
 ├── styles.css                  external stylesheet, organised mobile-first
 ├── app.js                      small vanilla script for menu and form behaviour
 ├── favicon.svg                 local brand favicon
@@ -36,12 +36,13 @@ Then visit `http://localhost:4174/index.html`.
 └── .gitignore
 ```
 
-`index.html` is the single entry point for the whole project. All paths are relative (`./assets/...`, `./styles.css`, `./app.js`), so the same files work from `file://` and from a web server.
+`index.html` is the single entry point for the whole project. It is self-contained: CSS, JavaScript and all five images are embedded, so one file renders the complete site from `file://`, a web server or a phone browser. `styles.css`, `app.js` and `assets/` remain as readable source files; after editing them, regenerate the single-file `index.html`.
 
 ## How the code is organised
 
 ### `index.html`
 
+- Self-contained offline build: one `<style>` block, one `<script>` block and six base64 data URIs; no external file requests and no `style=` attributes.
 - Semantic landmarks: `header`, `nav`, `main`, `section` and `footer`.
 - One `h1`, four `h2` section headings and `h3` headings inside sections.
 - Approved brand copy used verbatim.
@@ -51,13 +52,13 @@ Then visit `http://localhost:4174/index.html`.
 - Native `<details>`/`<summary>` elements for the FAQ, so no extra JavaScript is needed there.
 - The mobile navigation is a real `<nav>` controlled by a `<button>` with `aria-expanded` and `aria-controls`.
 
-### `styles.css`
+### `styles.css` (readable source)
 
 Organised in clearly labelled sections: design tokens, reset/base, shared helpers, header, hero, services, process, form, FAQ/footer, then larger-screen breakpoints. It uses the supplied palette and Arial/Helvetica/sans-serif stack, a 1260px content width, 20px mobile padding, 30–80px section spacing, visible focus outlines and a reduced-motion media query. There are no inline `style=` attributes.
 
 Breakpoints: 640px (two service columns), 768px (hero and process grids), 769px (desktop navigation), 900px (two-column form and FAQ), 1024px (three service columns and larger spacing), with a small-screen adjustment below 380px.
 
-### `app.js`
+### `app.js` (readable source)
 
 A readable, commented vanilla script in two parts:
 
@@ -68,14 +69,13 @@ The form makes no `fetch`, `XMLHttpRequest` or third-party requests, and it neve
 
 ## Verification
 
-Actual results are in `ACCEPTANCE_TEST_LOG.csv` and `evidence/final-verification.json`; full-page screenshots are in `evidence/screenshots/`.
+Actual results are in `ACCEPTANCE_TEST_LOG.csv`, `evidence/final-verification.json`, `evidence/single-file-offline-check.json` and `evidence/single-file-performance.json`; full-page screenshots are in `evidence/screenshots/`.
 
-- Opened directly from `file://` in Microsoft Edge 158 at 320, 375, 390, 768, 1024, 1200 and 1440px: CSS applied, all five images loaded, no horizontal overflow, no console errors and no failed requests.
-- Served over local HTTP and checked again: stylesheet and images loaded correctly with no console errors.
-- Published at `https://sen-business-studio.vercel.app` and rechecked in Edge at 1440 and 390px: all images and the stylesheet loaded, no console errors or failed requests, and the menu/form flows still passed (`evidence/live-deployment-check.json`).
-- Navigation anchors, keyboard mobile menu, blank/invalid/valid form flows, focus handling and field clearing all passed.
+- The self-contained `index.html` was opened from `file://` in Microsoft Edge 158 at 320, 375, 390, 768, 1024, 1200 and 1440px: embedded CSS/JS/images applied, all five images loaded, zero external requests, no horizontal overflow, no console errors, no failed requests and no `style=` attributes (`evidence/single-file-offline-check.json`).
+- The earlier external-file build was also checked over local HTTP at the same widths (`evidence/final-verification.json`).
+- Navigation anchors, keyboard mobile menu, blank/invalid/valid form flows, focus handling and field clearing all passed on the single-file build.
 - The hero WebP was re-encoded from the supplied PNG with its alpha channel preserved, removing the black corner wedges created by the earlier conversion. The rendered hero element contained zero dark pixels at 320, 768 and 1440px (`evidence/hero-image-check.json`).
-- **Measured performance:** Windows 11 desktop, headless Edge 158, Slow 4G emulation (1.6 Mbps down, 750 Kbps up, 150 ms RTT), cache disabled. Three runs: 607, 613 and 596 ms; **median load 607 ms**, about 44 KB transferred. This is below the 2-second target in that environment.
+- **Measured performance:** Windows 11 desktop, headless Edge 158, Slow 4G emulation (1.6 Mbps down, 750 Kbps up, 150 ms RTT), cache disabled. Three runs: 514, 465 and 466 ms; **median load 466 ms**, about 59 KB transferred. This is below the 2-second target in that environment.
 - **Not tested:** Chrome, Firefox and Safari were not run; they are marked `NOT_TESTED` in the log. No manual screen-reader session was performed; accessibility checks were programmatic/structural.
 
 The supplied PNG design references could not be displayed in the development environment. Layout, colours, spacing and copy follow `CONTENT_AND_DESIGN.md`, the written brief and the supplied SVG/WebP assets; a pixel-level visual comparison is not claimed.
@@ -90,7 +90,14 @@ The site is published:
 
 No build command or environment variables are needed; Vercel serves the root `index.html` as a static site. The Vercel-specific local files `.vercel/` and `.env.local` are gitignored.
 
-Google Drive previews `index.html` as source code and cannot load its linked CSS, JavaScript or images, so the live Vercel URL is the correct way to view the finished site on desktop and mobile. `01 - OPEN LIVE WEBSITE.txt` and `01 - OPEN LIVE WEBSITE QR.png` are ready to upload to Drive as shortcuts to that URL. Do not upload `.git`, `.vercel/` or `.env.local` to the submission folder.
+Google Drive previews `index.html` as source code, so do not use Drive preview to judge the output. Use the live Vercel URL, or open the downloaded single-file `index.html` in a browser. `01 - OPEN LIVE WEBSITE.txt` and `01 - OPEN LIVE WEBSITE QR.png` are ready to upload to Drive as shortcuts.
+
+### Opening the offline file on a phone
+
+- **Android:** download `index.html` from Drive, open it from Files/Downloads, and choose Chrome or Edge if Drive shows code.
+- **iPhone:** save `index.html` to Files, then open it with a browser that supports local HTML, such as Chrome or a file-manager browser like Documents by Readdle. Safari/Files Quick Look may show source rather than rendering the page.
+
+The file is self-contained, so no other project files are needed on the phone. Do not upload `.git`, `.vercel/` or `.env.local` to the submission folder.
 
 Remaining reviewer/account actions:
 

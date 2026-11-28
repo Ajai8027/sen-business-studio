@@ -1,0 +1,29 @@
+{
+  "generatedAt": "2026-11-28T06:50:11.020Z",
+  "device": "Windows 11 desktop, headless Microsoft Edge",
+  "browser": "158.0.4370.33",
+  "url": "http://localhost:4175/index.html",
+  "networkProfile": "Slow 4G: 1.6 Mbps down, 750 Kbps up, 150 ms RTT (CDP cellular4g emulation), cache disabled",
+  "runs": [
+    {
+      "loadMs": 514,
+      "fcpMs": 716,
+      "lcpMs": 716,
+      "transferredBytes": 59012
+    },
+    {
+      "loadMs": 465,
+      "fcpMs": 296,
+      "lcpMs": 440,
+      "transferredBytes": 59012
+    },
+    {
+      "loadMs": 466,
+      "fcpMs": 316,
+      "lcpMs": 440,
+      "transferredBytes": 59012
+    }
+  ],
+  "medianLoadMs": 466,
+  "targetMet": true
+}

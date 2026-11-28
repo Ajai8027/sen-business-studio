@@ -6,11 +6,13 @@ Live website URL:      https://sen-business-studio.vercel.app
 
 Completed:
 - Plain HTML/CSS/JS single-page website; root index.html is the only entry point.
-- Opens directly from file:// offline and from any static web host.
-- Semantic HTML5, external styles.css, readable app.js and local image assets.
-- Responsive layouts checked at 320, 375, 390, 768, 1024, 1200 and 1440px in Microsoft Edge.
+- index.html is now a single self-contained file: CSS, JavaScript and all images are embedded as data URIs, so one file renders the full site offline.
+- styles.css, app.js, favicon.svg and assets/ remain in the project as readable source files.
+- Opens directly from file:// offline, from a phone browser and from any static web host.
+- Semantic HTML5, one h1, labelled form, accessible mobile menu and no style= attributes.
+- Responsive layouts checked at 320, 375, 390, 768, 1024, 1200 and 1440px in Microsoft Edge with zero external requests and zero console errors.
 - Keyboard mobile menu and client-side form validation with no network transmission of user data.
-- Median throttled 4G load 607 ms over three runs in headless Edge 158.
+- Median throttled 4G load 466 ms over three runs in headless Edge 158.
 - Pushed to the public GitHub repository above on the main branch.
 - Deployed to Vercel with Git auto-deploys; the live URL above was verified in Edge with no console errors.
 - README.md, ACCEPTANCE_TEST_LOG.csv, screenshots and machine-readable evidence are included.
@@ -18,7 +20,7 @@ Completed:
 
 Not tested: Chrome, Firefox and Safari (recorded as NOT_TESTED in the acceptance log).
 
-Google Drive previews HTML as source code, so use the live Vercel URL to view the finished site on desktop and mobile. The files "01 - OPEN LIVE WEBSITE.txt" and "01 - OPEN LIVE WEBSITE QR.png" are included as ready-to-upload shortcuts. Do not upload .git, .vercel/ or .env.local to the submission folder.
+Google Drive previews HTML as source code, so use the live Vercel URL or open the downloaded index.html in a phone browser. On Android, download index.html and open it with Chrome/Edge. On iPhone, save it to Files and open it with Chrome or a file-manager browser such as Documents by Readdle; Safari/Files Quick Look may show source. The files "01 - OPEN LIVE WEBSITE.txt" and "01 - OPEN LIVE WEBSITE QR.png" are included as ready-to-upload shortcuts. Do not upload .git, .vercel/ or .env.local to the submission folder.
 
 Remaining reviewer/account actions:
 1. Place the repository URL, live URL, README, completed test log, screenshots, completion note and the two shortcut files in one Google Drive folder.
