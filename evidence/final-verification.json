@@ -1,0 +1,441 @@
+{
+  "generatedAt": "2026-11-28T05:50:34.791Z",
+  "browser": "158.0.4370.33",
+  "fileUrl": "file:///.../index.html",
+  "httpUrl": "http://127.0.0.1:4174/index.html",
+  "viewports": [
+    {
+      "width": 320,
+      "h1": "Practical strategy. Measurable progress.",
+      "h1Count": 1,
+      "h2Count": 4,
+      "bodyBackground": "rgb(247, 250, 249)",
+      "headerSticky": true,
+      "headerHeight": 83,
+      "scrollWidth": 320,
+      "innerWidth": 320,
+      "images": [
+        {
+          "src": "./assets/sen_business_studio_logo.svg",
+          "loaded": true
+        },
+        {
+          "src": "./assets/growth_dashboard_illustration.webp",
+          "loaded": true
+        },
+        {
+          "src": "./assets/icon_strategy.svg",
+          "loaded": true
+        },
+        {
+          "src": "./assets/icon_operations.svg",
+          "loaded": true
+        },
+        {
+          "src": "./assets/icon_clarity.svg",
+          "loaded": true
+        }
+      ],
+      "navLinks": 5,
+      "formControls": 4,
+      "linksWithoutTextOrLabel": 0,
+      "overflow": false,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "width": 375,
+      "h1": "Practical strategy. Measurable progress.",
+      "h1Count": 1,
+      "h2Count": 4,
+      "bodyBackground": "rgb(247, 250, 249)",
+      "headerSticky": true,
+      "headerHeight": 83,
+      "scrollWidth": 375,
+      "innerWidth": 375,
+      "images": [
+        {
+          "src": "./assets/sen_business_studio_logo.svg",
+          "loaded": true
+        },
+        {
+          "src": "./assets/growth_dashboard_illustration.webp",
+          "loaded": true
+        },
+        {
+          "src": "./assets/icon_strategy.svg",
+          "loaded": true
+        },
+        {
+          "src": "./assets/icon_operations.svg",
+          "loaded": true
+        },
+        {
+          "src": "./assets/icon_clarity.svg",
+          "loaded": true
+        }
+      ],
+      "navLinks": 5,
+      "formControls": 4,
+      "linksWithoutTextOrLabel": 0,
+      "overflow": false,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "width": 390,
+      "h1": "Practical strategy. Measurable progress.",
+      "h1Count": 1,
+      "h2Count": 4,
+      "bodyBackground": "rgb(247, 250, 249)",
+      "headerSticky": true,
+      "headerHeight": 83,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "images": [
+        {
+          "src": "./assets/sen_business_studio_logo.svg",
+          "loaded": true
+        },
+        {
+          "src": "./assets/growth_dashboard_illustration.webp",
+          "loaded": true
+        },
+        {
+          "src": "./assets/icon_strategy.svg",
+          "loaded": true
+        },
+        {
+          "src": "./assets/icon_operations.svg",
+          "loaded": true
+        },
+        {
+          "src": "./assets/icon_clarity.svg",
+          "loaded": true
+        }
+      ],
+      "navLinks": 5,
+      "formControls": 4,
+      "linksWithoutTextOrLabel": 0,
+      "overflow": false,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "width": 768,
+      "h1": "Practical strategy. Measurable progress.",
+      "h1Count": 1,
+      "h2Count": 4,
+      "bodyBackground": "rgb(247, 250, 249)",
+      "headerSticky": true,
+      "headerHeight": 83,
+      "scrollWidth": 768,
+      "innerWidth": 768,
+      "images": [
+        {
+          "src": "./assets/sen_business_studio_logo.svg",
+          "loaded": true
+        },
+        {
+          "src": "./assets/growth_dashboard_illustration.webp",
+          "loaded": true
+        },
+        {
+          "src": "./assets/icon_strategy.svg",
+          "loaded": true
+        },
+        {
+          "src": "./assets/icon_operations.svg",
+          "loaded": true
+        },
+        {
+          "src": "./assets/icon_clarity.svg",
+          "loaded": true
+        }
+      ],
+      "navLinks": 5,
+      "formControls": 4,
+      "linksWithoutTextOrLabel": 0,
+      "overflow": false,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "width": 1024,
+      "h1": "Practical strategy. Measurable progress.",
+      "h1Count": 1,
+      "h2Count": 4,
+      "bodyBackground": "rgb(247, 250, 249)",
+      "headerSticky": true,
+      "headerHeight": 101,
+      "scrollWidth": 1024,
+      "innerWidth": 1024,
+      "images": [
+        {
+          "src": "./assets/sen_business_studio_logo.svg",
+          "loaded": true
+        },
+        {
+          "src": "./assets/growth_dashboard_illustration.webp",
+          "loaded": true
+        },
+        {
+          "src": "./assets/icon_strategy.svg",
+          "loaded": true
+        },
+        {
+          "src": "./assets/icon_operations.svg",
+          "loaded": true
+        },
+        {
+          "src": "./assets/icon_clarity.svg",
+          "loaded": true
+        }
+      ],
+      "navLinks": 5,
+      "formControls": 4,
+      "linksWithoutTextOrLabel": 0,
+      "overflow": false,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "width": 1200,
+      "h1": "Practical strategy. Measurable progress.",
+      "h1Count": 1,
+      "h2Count": 4,
+      "bodyBackground": "rgb(247, 250, 249)",
+      "headerSticky": true,
+      "headerHeight": 101,
+      "scrollWidth": 1200,
+      "innerWidth": 1200,
+      "images": [
+        {
+          "src": "./assets/sen_business_studio_logo.svg",
+          "loaded": true
+        },
+        {
+          "src": "./assets/growth_dashboard_illustration.webp",
+          "loaded": true
+        },
+        {
+          "src": "./assets/icon_strategy.svg",
+          "loaded": true
+        },
+        {
+          "src": "./assets/icon_operations.svg",
+          "loaded": true
+        },
+        {
+          "src": "./assets/icon_clarity.svg",
+          "loaded": true
+        }
+      ],
+      "navLinks": 5,
+      "formControls": 4,
+      "linksWithoutTextOrLabel": 0,
+      "overflow": false,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "width": 1440,
+      "h1": "Practical strategy. Measurable progress.",
+      "h1Count": 1,
+      "h2Count": 4,
+      "bodyBackground": "rgb(247, 250, 249)",
+      "headerSticky": true,
+      "headerHeight": 101,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "images": [
+        {
+          "src": "./assets/sen_business_studio_logo.svg",
+          "loaded": true
+        },
+        {
+          "src": "./assets/growth_dashboard_illustration.webp",
+          "loaded": true
+        },
+        {
+          "src": "./assets/icon_strategy.svg",
+          "loaded": true
+        },
+        {
+          "src": "./assets/icon_operations.svg",
+          "loaded": true
+        },
+        {
+          "src": "./assets/icon_clarity.svg",
+          "loaded": true
+        }
+      ],
+      "navLinks": 5,
+      "formControls": 4,
+      "linksWithoutTextOrLabel": 0,
+      "overflow": false,
+      "consoleErrors": [],
+      "failedRequests": []
+    }
+  ],
+  "tests": {
+    "file_offline": {
+      "passed": true,
+      "details": {
+        "consoleErrors": [],
+        "failedRequests": []
+      }
+    },
+    "http_online": {
+      "passed": true,
+      "details": {
+        "h1": "Practical strategy. Measurable progress.",
+        "images": true,
+        "stylesheet": true,
+        "consoleErrors": [],
+        "failedRequests": []
+      }
+    },
+    "navigation": {
+      "passed": true,
+      "details": [
+        {
+          "hash": "#services",
+          "urlHash": "#services",
+          "targetExists": true
+        },
+        {
+          "hash": "#why-us",
+          "urlHash": "#why-us",
+          "targetExists": true
+        },
+        {
+          "hash": "#process",
+          "urlHash": "#process",
+          "targetExists": true
+        },
+        {
+          "hash": "#faq",
+          "urlHash": "#faq",
+          "targetExists": true
+        },
+        {
+          "hash": "#register",
+          "urlHash": "#register",
+          "targetExists": true
+        }
+      ]
+    },
+    "mobile_menu": {
+      "passed": true,
+      "details": {
+        "opened": "true",
+        "firstFocus": "Services",
+        "closed": "false",
+        "focusReturned": true,
+        "consoleErrors": []
+      }
+    },
+    "blank_form": {
+      "passed": true,
+      "details": {
+        "errors": [
+          "Enter a name between 2 and 80 characters.",
+          "Enter your work email.",
+          "Select a business focus.",
+          "Please agree to be contacted about your request."
+        ],
+        "focused": "fullName",
+        "successHidden": true
+      }
+    },
+    "invalid_email": {
+      "passed": true,
+      "details": {
+        "error": "Enter a valid email address.",
+        "focused": "workEmail",
+        "ariaInvalid": "true"
+      }
+    },
+    "consent_required": {
+      "passed": true,
+      "details": {
+        "error": "Please agree to be contacted about your request.",
+        "focused": "consent",
+        "successHidden": true
+      }
+    },
+    "valid_submission": {
+      "passed": true,
+      "details": {
+        "message": "Thanks — your request has been recorded on this device.",
+        "visible": true,
+        "values": {
+          "name": "",
+          "email": "",
+          "focus": "",
+          "consent": false
+        },
+        "externalRequests": [],
+        "consoleErrors": []
+      }
+    },
+    "performance": {
+      "passed": true,
+      "details": {
+        "device": "Windows 11 desktop, headless Microsoft Edge",
+        "browser": "158.0.4370.33",
+        "networkProfile": "Slow 4G: 1.6 Mbps down, 750 Kbps up, 150 ms RTT (CDP cellular4g emulation), cache disabled",
+        "runs": [
+          {
+            "loadMs": 607,
+            "fcpMs": 636,
+            "lcpMs": 660,
+            "transferredBytes": 43674
+          },
+          {
+            "loadMs": 613,
+            "fcpMs": 584,
+            "lcpMs": 644,
+            "transferredBytes": 43674
+          },
+          {
+            "loadMs": 596,
+            "fcpMs": 580,
+            "lcpMs": 624,
+            "transferredBytes": 43674
+          }
+        ],
+        "medianLoadMs": 607,
+        "targetMet": true
+      }
+    }
+  },
+  "performance": {
+    "device": "Windows 11 desktop, headless Microsoft Edge",
+    "browser": "158.0.4370.33",
+    "networkProfile": "Slow 4G: 1.6 Mbps down, 750 Kbps up, 150 ms RTT (CDP cellular4g emulation), cache disabled",
+    "runs": [
+      {
+        "loadMs": 607,
+        "fcpMs": 636,
+        "lcpMs": 660,
+        "transferredBytes": 43674
+      },
+      {
+        "loadMs": 613,
+        "fcpMs": 584,
+        "lcpMs": 644,
+        "transferredBytes": 43674
+      },
+      {
+        "loadMs": 596,
+        "fcpMs": 580,
+        "lcpMs": 624,
+        "transferredBytes": 43674
+      }
+    ],
+    "medianLoadMs": 607,
+    "targetMet": true
+  }
+}

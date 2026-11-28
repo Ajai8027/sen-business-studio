@@ -1,0 +1,21 @@
+Test_ID,Area,Viewport_or_Environment,Test_Action,Expected_Result,Actual_Result,Status,Evidence_Path
+T01,Build,Static files,Open project structure,HTML/CSS/JS structured and linked,"Single index.html linked to ./styles.css and ./app.js; relative ./assets paths; no build step or dependencies required",PASS,README.md
+T02,Navigation,Desktop 1440,Click every navigation link,Scrolls to correct section,"All five links (#services, #why-us, #process, #faq, #register) set the matching hash and the target element exists",PASS,evidence/final-verification.json
+T03,Navigation,Mobile 390,Toggle mobile menu with keyboard,Menu accessible and focusable,"Enter opened menu with aria-expanded=true and focus on first link (Services); Escape closed it and returned focus to the toggle button",PASS,evidence/final-verification.json
+T04,Layout,320px,Resize viewport,No horizontal scroll,"scrollWidth=320 equal to innerWidth=320; all images load; no console errors; screenshot captured",PASS,evidence/screenshots/sen-business-studio-320.png
+T05,Layout,375px,Resize viewport,Readable layout,"No overflow; single h1 and four h2 headings; 20px mobile padding; zero console errors",PASS,evidence/final-verification.json
+T06,Layout,390px,Resize viewport,Matches design hierarchy,"Stacked service cards; full-width form fields; brand palette applied; no overflow",PASS,evidence/final-verification.json
+T07,Layout,768px,Resize viewport,Tablet layout stable,"Two-column service grid; header 83px including border; no overflow; screenshot captured",PASS,evidence/screenshots/sen-business-studio-768.png
+T08,Layout,1200px,Resize viewport,Cards in grid,"Three-column service grid; content width 1200px; no overflow",PASS,evidence/final-verification.json
+T09,Layout,1440px,Resize viewport,Desktop design hierarchy,"Header 101px; container capped at 1260px; three-column cards; no overflow; screenshot captured",PASS,evidence/screenshots/sen-business-studio-1440.png
+T10,Form,Desktop,Submit blank form,Field errors visible,"Four visible field errors; focus moved to fullName; success message hidden",PASS,evidence/final-verification.json
+T11,Form,Mobile,Invalid email,Error shown and focus managed,"Error 'Enter a valid email address.' displayed; aria-invalid=true; focus moved to workEmail",PASS,evidence/final-verification.json
+T12,Form,Mobile,Consent unchecked,Submission blocked,"Consent error displayed; focus moved to consent; success message hidden",PASS,evidence/final-verification.json
+T13,Form,Desktop,Valid form submission,"Local success state, no network","Approved message displayed; all fields cleared; no external or XHR requests; zero console errors",PASS,evidence/final-verification.json
+T14,Accessibility,Keyboard,Tab through site,"Visible focus, logical order","Skip link is first; header navigation and form controls follow in logical order; focus outlines are 3px gold; programmatic keyboard checks passed",PASS,evidence/final-verification.json
+T15,Accessibility,Screen reader,Review labels and headings,Semantic regions and labels,"All four controls have labels; one h1 then h2/h3; header/main/nav/footer landmarks present; alt text and dimensions present; structural review only - no manual screen-reader session",PASS,evidence/final-verification.json
+T16,Chrome,Desktop/mobile,Inspect console,No runtime errors,"NOT_TESTED - Chrome was not run; equivalent headless Microsoft Edge 158 checks at seven widths produced 0 console errors",NOT_TESTED,evidence/final-verification.json
+T17,Firefox,Desktop/mobile,Inspect UI,No layout defects,"NOT_TESTED - Firefox was not run",NOT_TESTED,N/A
+T18,Safari,Mobile,Inspect UI,No layout defects,"NOT_TESTED - Safari is unavailable in this Windows environment",NOT_TESTED,N/A
+T19,Performance,4G throttling,Measure initial load,Under 2 s target; record measured result,"Device: Windows 11 desktop; browser: Microsoft Edge 158.0.4370.33; profile: Slow 4G 1.6 Mbps down/750 Kbps up/150 ms RTT, cache disabled. Runs 607/613/596 ms; median 607 ms; ~44 KB transferred",PASS,evidence/final-verification.json
+T20,Images,All,Inspect WebP and logo,"Assets load, alt text accurate","Local WebP hero (820x610) re-encoded with alpha preserved so no black corner wedges remain; logo SVG with descriptive alt, three decorative icons with alt=''; all five images loaded at all seven widths",PASS,evidence/hero-image-check.json

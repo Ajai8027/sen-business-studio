@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#12293B" />
+    <meta
+      name="description"
+      content="Sen Business Studio offers practical business advisory and operations support for growing teams. Request a discovery call."
+    />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="preload" as="image" href="./assets/growth_dashboard_illustration.webp" />
+    <link rel="stylesheet" href="./styles.css" />
+    <title>Sen Business Studio | Practical strategy. Measurable progress.</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header" id="top">
+      <div class="container header__inner">
+        <a class="brand" href="#top" aria-label="Sen Business Studio, back to top">
+          <img
+            class="brand__logo"
+            src="./assets/sen_business_studio_logo.svg"
+            width="330"
+            height="76"
+            alt="Sen Business Studio"
+          />
+        </a>
+
+        <nav class="nav" aria-label="Main navigation">
+          <a class="nav__link" href="#services">Services</a>
+          <a class="nav__link" href="#why-us">Why us</a>
+          <a class="nav__link" href="#process">Process</a>
+          <a class="nav__link" href="#faq">FAQ</a>
+          <a class="button button--primary" href="#register">Book a discovery call</a>
+        </nav>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-navigation"
+          aria-label="Open menu"
+        >
+          <span class="menu-toggle__text">Menu</span>
+          <span class="menu-icon" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+
+      <nav class="mobile-nav" id="mobile-navigation" aria-label="Mobile navigation" hidden>
+        <div class="container mobile-nav__inner">
+          <a class="nav__link" href="#services">Services</a>
+          <a class="nav__link" href="#why-us">Why us</a>
+          <a class="nav__link" href="#process">Process</a>
+          <a class="nav__link" href="#faq">FAQ</a>
+          <a class="button button--primary" href="#register">Book a discovery call</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero__inner">
+          <div class="hero__copy">
+            <p class="eyebrow">BUSINESS GROWTH, SIMPLIFIED</p>
+            <h1 class="heading" id="hero-title">Practical strategy. Measurable progress.</h1>
+            <p class="hero__description">
+              Clear business planning, streamlined operations and hands-on guidance to help growing
+              teams make confident decisions.
+            </p>
+            <div class="hero__actions">
+              <a class="button button--primary" href="#register">Book a discovery call</a>
+              <a class="button button--secondary" href="#services">Explore services</a>
+            </div>
+          </div>
+
+          <img
+            class="hero__art"
+            src="./assets/growth_dashboard_illustration.webp"
+            width="820"
+            height="610"
+            alt="Dashboard illustration showing business growth metrics and an upward trend"
+          />
+        </div>
+      </section>
+
+      <section class="section services" id="services" aria-labelledby="services-title">
+        <div class="container">
+          <div class="services__intro" id="why-us">
+            <h2 class="heading" id="services-title">Built for businesses ready to move forward</h2>
+            <p class="subheading">Focused advice. Useful tools. A clear plan for what comes next.</p>
+          </div>
+
+          <ul class="card-grid">
+            <li class="service-card">
+              <img src="./assets/icon_strategy.svg" width="52" height="52" alt="" />
+              <h3>Strategy &amp; Planning</h3>
+              <p>Shape priorities and build a practical roadmap for growth.</p>
+            </li>
+            <li class="service-card">
+              <img src="./assets/icon_operations.svg" width="52" height="52" alt="" />
+              <h3>Smarter Operations</h3>
+              <p>Simplify workflows and make room for higher-value work.</p>
+            </li>
+            <li class="service-card">
+              <img src="./assets/icon_clarity.svg" width="52" height="52" alt="" />
+              <h3>Decision Clarity</h3>
+              <p>Bring structure to business choices with clear insights.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section process" id="process" aria-labelledby="process-title">
+        <div class="container">
+          <h2 class="heading" id="process-title">A simple, collaborative process</h2>
+          <ol class="process__steps">
+            <li class="process__step">
+              <h3>Understand</h3>
+              <p>Discuss goals and current challenges.</p>
+            </li>
+            <li class="process__step">
+              <h3>Prioritize</h3>
+              <p>Identify practical next steps.</p>
+            </li>
+            <li class="process__step">
+              <h3>Move Forward</h3>
+              <p>Build momentum with a clear plan.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section register" id="register" aria-labelledby="register-title">
+        <div class="container register__inner">
+          <div class="register__intro">
+            <h2 class="heading" id="register-title">Request a discovery call</h2>
+            <p class="subheading">Tell us a little about your business. We will review your request.</p>
+          </div>
+
+          <form class="form" id="discovery-form" novalidate>
+            <div class="form__field">
+              <label class="form__label" for="fullName">Full Name</label>
+              <input
+                class="form__control"
+                id="fullName"
+                name="fullName"
+                type="text"
+                required
+                minlength="2"
+                maxlength="80"
+                autocomplete="name"
+                aria-invalid="false"
+                aria-describedby="fullName-error"
+              />
+              <p class="form__error" id="fullName-error" role="alert" hidden></p>
+            </div>
+
+            <div class="form__field">
+              <label class="form__label" for="workEmail">Work Email</label>
+              <input
+                class="form__control"
+                id="workEmail"
+                name="workEmail"
+                type="email"
+                required
+                autocomplete="email"
+                aria-invalid="false"
+                aria-describedby="workEmail-error"
+              />
+              <p class="form__error" id="workEmail-error" role="alert" hidden></p>
+            </div>
+
+            <div class="form__field">
+              <label class="form__label" for="businessFocus">Business Focus</label>
+              <select
+                class="form__control"
+                id="businessFocus"
+                name="businessFocus"
+                required
+                aria-invalid="false"
+                aria-describedby="businessFocus-error"
+              >
+                <option value="">Select a focus area</option>
+                <option value="Strategy">Strategy</option>
+                <option value="Operations">Operations</option>
+                <option value="Growth planning">Growth planning</option>
+                <option value="Other">Other</option>
+              </select>
+              <p class="form__error" id="businessFocus-error" role="alert" hidden></p>
+            </div>
+
+            <div class="form__checkbox-field">
+              <input
+                class="form__checkbox"
+                id="consent"
+                name="consent"
+                type="checkbox"
+                required
+                aria-invalid="false"
+                aria-describedby="consent-error"
+              />
+              <label class="form__label" for="consent">I agree to be contacted about my request.</label>
+              <p class="form__error" id="consent-error" role="alert" hidden></p>
+            </div>
+
+            <button class="button button--primary form__submit" type="submit">Send request</button>
+
+            <p class="form__success" id="form-success" role="status" hidden>
+              Thanks — your request has been recorded on this device.
+            </p>
+          </form>
+        </div>
+      </section>
+
+      <section class="section faq" id="faq" aria-labelledby="faq-title">
+        <div class="container faq__inner">
+          <h2 class="heading" id="faq-title">FAQ</h2>
+          <div class="faq__list">
+            <details class="faq__item">
+              <summary class="faq__question">
+                <h3>Who is this for?</h3>
+              </summary>
+              <p class="faq__answer">Growing teams and independent business owners.</p>
+            </details>
+            <details class="faq__item">
+              <summary class="faq__question">
+                <h3>Is the first call a commitment?</h3>
+              </summary>
+              <p class="faq__answer">No, it is an introductory conversation.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© Sen Business Studio | Business advisory and operations support</p>
+      </div>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

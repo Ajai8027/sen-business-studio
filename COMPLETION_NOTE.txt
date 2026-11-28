@@ -1,0 +1,24 @@
+SEN BUSINESS STUDIO - COMPLETION NOTE
+Job ID: 5wSOWVtXpLMaaxvlAVT3
+
+GitHub repository URL: PENDING - create the repository and push this folder, then replace this placeholder.
+Live website URL:      PENDING - deploy the folder to a static host, then replace this placeholder.
+
+Completed:
+- Plain HTML/CSS/JS single-page website; root index.html is the only entry point.
+- Opens directly from file:// offline and from any static web host.
+- Semantic HTML5, external styles.css, readable app.js and local image assets.
+- Responsive layouts checked at 320, 375, 390, 768, 1024, 1200 and 1440px in Microsoft Edge.
+- Keyboard mobile menu and client-side form validation with no network transmission of user data.
+- Median throttled 4G load 607 ms over three runs in headless Edge 158.
+- README.md, ACCEPTANCE_TEST_LOG.csv, screenshots and machine-readable evidence are included.
+- The offline/ folder is retained as a mirrored asset/CSS/JS copy and deliberately contains no index.html.
+
+Not tested: Chrome, Firefox and Safari (recorded as NOT_TESTED in the acceptance log).
+
+Remaining publisher/reviewer actions:
+1. Push these files to GitHub.
+2. Deploy the folder to Vercel/Netlify or another static host and confirm the live URL has no console errors.
+3. Add the finished URLs above.
+4. Place all deliverables in one Google Drive folder and share it with the authorized reviewer as Viewer.
+5. Submit the folder link through SkillNexa.

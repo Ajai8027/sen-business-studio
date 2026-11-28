@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-11-28T05:50:11.517Z",
+  "browser": "158.0.4370.33",
+  "checks": [
+    {
+      "width": 320,
+      "complete": true,
+      "naturalWidth": 820,
+      "naturalHeight": 610,
+      "src": "./assets/growth_dashboard_illustration.webp",
+      "consoleErrors": []
+    },
+    {
+      "width": 768,
+      "complete": true,
+      "naturalWidth": 820,
+      "naturalHeight": 610,
+      "src": "./assets/growth_dashboard_illustration.webp",
+      "consoleErrors": []
+    },
+    {
+      "width": 1440,
+      "complete": true,
+      "naturalWidth": 820,
+      "naturalHeight": 610,
+      "src": "./assets/growth_dashboard_illustration.webp",
+      "consoleErrors": []
+    }
+  ]
+}
