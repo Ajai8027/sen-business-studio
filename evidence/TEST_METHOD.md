@@ -11,6 +11,7 @@ The final deliverable is a plain HTML/CSS/JS site. All checks were performed aga
 - The same folder was served with `python -m http.server 4174` and loaded over `http://127.0.0.1:4174/index.html` to confirm the online-style path works too.
 - Navigation hashes, keyboard menu (`Enter`, `Escape`, focus return), blank/invalid/valid form flows and focus management were checked in the browser.
 - Form tests used fictional data only (`Jordan Lee`, `jordan@example.com`). No real registration submissions were used or stored.
+- After publishing, the production URL `https://sen-business-studio.vercel.app` was opened in Edge at 1440px and 390px. Images, stylesheet, navigation, keyboard menu and form flows were rechecked; results are in `live-deployment-check.json`.
 - The hero WebP was re-encoded from the supplied PNG with alpha preserved. The rendered hero element was checked at 320, 768 and 1440px and contained zero dark corner pixels; results are in `hero-image-check.json`.
 
 ## Performance measurement
@@ -22,7 +23,10 @@ The final deliverable is a plain HTML/CSS/JS site. All checks were performed aga
 ## Evidence files
 
 - `final-verification.json` — complete viewport, interaction, console and performance results.
-- `screenshots/sen-business-studio-320.png`, `sen-business-studio-768.png`, `sen-business-studio-1440.png` — final full-page screenshots.
+- `live-deployment-check.json` — production URL verification after the Vercel Git deployment.
+- `hero-image-check.json` — alpha-preserving hero image verification.
+- `screenshots/sen-business-studio-320.png`, `sen-business-studio-768.png`, `sen-business-studio-1440.png` — final local full-page screenshots.
+- `screenshots/sen-business-studio-live.png` — full-page screenshot of the published site.
 - `../ACCEPTANCE_TEST_LOG.csv` — the 20 supplied scenarios with honest outcomes.
 
 ## Limits

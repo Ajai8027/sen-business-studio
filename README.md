@@ -70,6 +70,7 @@ Actual results are in `ACCEPTANCE_TEST_LOG.csv` and `evidence/final-verification
 
 - Opened directly from `file://` in Microsoft Edge 158 at 320, 375, 390, 768, 1024, 1200 and 1440px: CSS applied, all five images loaded, no horizontal overflow, no console errors and no failed requests.
 - Served over local HTTP and checked again: stylesheet and images loaded correctly with no console errors.
+- Published at `https://sen-business-studio.vercel.app` and rechecked in Edge at 1440 and 390px: all images and the stylesheet loaded, no console errors or failed requests, and the menu/form flows still passed (`evidence/live-deployment-check.json`).
 - Navigation anchors, keyboard mobile menu, blank/invalid/valid form flows, focus handling and field clearing all passed.
 - The hero WebP was re-encoded from the supplied PNG with its alpha channel preserved, removing the black corner wedges created by the earlier conversion. The rendered hero element contained zero dark pixels at 320, 768 and 1440px (`evidence/hero-image-check.json`).
 - **Measured performance:** Windows 11 desktop, headless Edge 158, Slow 4G emulation (1.6 Mbps down, 750 Kbps up, 150 ms RTT), cache disabled. Three runs: 607, 613 and 596 ms; **median load 607 ms**, about 44 KB transferred. This is below the 2-second target in that environment.
@@ -79,14 +80,18 @@ The supplied PNG design references could not be displayed in the development env
 
 ## Deployment and submission handoff
 
-To publish, upload the contents of this folder (including `index.html`, `styles.css`, `app.js`, `favicon.svg`, `assets/` and the documentation) to any static host. No framework preset or build command is needed. Vercel, Netlify, GitHub Pages and ordinary shared hosting are all suitable.
+The site is published:
+
+- GitHub: `https://github.com/Ajai8027/sen-business-studio` (public repository, `main` branch)
+- Live site: `https://sen-business-studio.vercel.app`
+- Vercel project: `sen-business-studio`, connected to the GitHub repository so future pushes to `main` deploy automatically.
+
+No build command or environment variables are needed; Vercel serves the root `index.html` as a static site. The Vercel-specific local files `.vercel/` and `.env.local` are gitignored.
 
 Remaining reviewer/account actions:
 
-1. Create a public GitHub repository and push these files (exclude `node_modules/` and `dist/`; neither is required).
-2. Deploy the folder and record the live URL in `COMPLETION_NOTE.txt`.
-3. Put the repository, live URL, README, completed test log, screenshots and completion note in one Google Drive folder.
-4. Share the folder with the authorized reviewer as **Viewer** and submit the folder link through SkillNexa.
+1. Put the repository URL, live URL, README, completed test log, screenshots and completion note in one Google Drive folder.
+2. Share the folder with the authorized reviewer as **Viewer** and submit the folder link through SkillNexa.
 
 ## Originality
 
