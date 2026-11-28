@@ -28,6 +28,8 @@ Then visit `http://localhost:4174/index.html`.
 ├── evidence/                   screenshots and machine-readable verification results
 │   ├── screenshots/
 │   └── final-verification.json
+├── 01 - OPEN LIVE WEBSITE.txt   Drive shortcut text with the live Vercel URL
+├── 01 - OPEN LIVE WEBSITE QR.png QR shortcut for phone viewing
 ├── README.md
 ├── ACCEPTANCE_TEST_LOG.csv
 ├── COMPLETION_NOTE.txt
@@ -88,9 +90,11 @@ The site is published:
 
 No build command or environment variables are needed; Vercel serves the root `index.html` as a static site. The Vercel-specific local files `.vercel/` and `.env.local` are gitignored.
 
+Google Drive previews `index.html` as source code and cannot load its linked CSS, JavaScript or images, so the live Vercel URL is the correct way to view the finished site on desktop and mobile. `01 - OPEN LIVE WEBSITE.txt` and `01 - OPEN LIVE WEBSITE QR.png` are ready to upload to Drive as shortcuts to that URL. Do not upload `.git`, `.vercel/` or `.env.local` to the submission folder.
+
 Remaining reviewer/account actions:
 
-1. Put the repository URL, live URL, README, completed test log, screenshots and completion note in one Google Drive folder.
+1. Put the repository URL, live URL, README, completed test log, screenshots, completion note and the two `01 - OPEN LIVE WEBSITE` shortcut files in one Google Drive folder.
 2. Share the folder with the authorized reviewer as **Viewer** and submit the folder link through SkillNexa.
 
 ## Originality

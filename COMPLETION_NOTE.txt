@@ -18,7 +18,10 @@ Completed:
 
 Not tested: Chrome, Firefox and Safari (recorded as NOT_TESTED in the acceptance log).
 
+Google Drive previews HTML as source code, so use the live Vercel URL to view the finished site on desktop and mobile. The files "01 - OPEN LIVE WEBSITE.txt" and "01 - OPEN LIVE WEBSITE QR.png" are included as ready-to-upload shortcuts. Do not upload .git, .vercel/ or .env.local to the submission folder.
+
 Remaining reviewer/account actions:
-1. Place the repository URL, live URL, README, completed test log, screenshots and completion note in one Google Drive folder.
-2. Share the folder with the authorized reviewer as Viewer.
-3. Submit the folder link through SkillNexa.
+1. Place the repository URL, live URL, README, completed test log, screenshots, completion note and the two shortcut files in one Google Drive folder.
+2. Delete .env.local, .vercel/ and .git from the Drive upload if they were included.
+3. Share the folder with the authorized reviewer as Viewer.
+4. Submit the folder link through SkillNexa.

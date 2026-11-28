@@ -1,0 +1,9 @@
+OPEN THE FINISHED WEBSITE HERE
+
+https://sen-business-studio.vercel.app
+
+Open this link on desktop or mobile to see the rendered website.
+
+Do not open index.html from the Google Drive preview. Google Drive shows the source code, not the finished page. It also cannot load the linked CSS, JavaScript and image files.
+
+The Google Drive folder is the deliverables bundle. The live website is hosted on Vercel and is the correct output view on every device.
